@@ -1,0 +1,24 @@
+{
+  "name": "agent_1f7bd226-8273-414d-9b5f-0bfd1a74bb94",
+  "version": "1.0.0",
+  "description": "",
+  "main": "app.js",
+  "scripts": {
+    "test": "vitest run"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://x-access-token:kgh2.VTxhL5cfVGstOLajdOJAhg%3D%3D%3AT8DTaTU5wglpAusYEsmN0A%3D%3D%3A2IpsMcHeINYhAPIPMvhl4ATmTUxF+BtgCR3UZP3LkNptV7bXjHgqUhIwoIhkvnik97zKXdvKSmU6+KOzHbXJmPdGlUTg4gtC5dxyQGV40x17wVtf%2Fg4CDLiF0Dra5BWX80RRjP%2FkBoWhmM+gpYWtEe+ZK50329XNfzhLNvyXy2gUhpZtivKNBUIoI1DsPYRqswk8jdE3YhFTf9wcATWnsqRh9rKRK71T%2FpWkX3ufi3HtyoUfQ7MCLKMirzrtdvXewgcyYy4gO1o3M8LdDE2zunWggAKWvY44Fu3d9vGPQ5U8HdDwzoUlTwZxWJeEeAveZ5%2FczNVnOIayIvC9a1YdhRLOSEhiFDfB4pYVIj%2FSB+JTNYHiAhMHoJTz1kcvzsx54FHEqKl3jz2Epn0H9nFIu4D+KseBlRP0qqJ3S7NUKjZQRv6hIbVt2I4E1f2+U7h8IW9Fea8pcnUbHOr317xBqNoGHm18LmYURqSJlwzpFArr%2FH+rL4cUOhcCbiYGU+ctI2ZF+piqVPZ1j6rGjvByhSPSFHr8X6JzNsL8DjaEm4J2HqmGxZZPj7GAkYByO4EMZ+TzsvpFURNqQgAXEophdKNiZVKE1SZVWEIRXvyu+gGSznhQ6OKL2DhT+cU9huP9a53ahE%2FTndzhZezQlr8iNeyw6r7WHV2Ia9go0gvTawH1E7xekYDdWKEM5+28QkR62e0bseOYJv008igZTdFDRypSmSlWYhmBxf4tFxeEMo1xW4rA+9jeuhcegofIjAjeQbs%3D@github.com/fishandscale/Test.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/fishandscale/Test/issues"
+  },
+  "homepage": "https://github.com/fishandscale/Test#readme",
+  "devDependencies": {
+    "jsdom": "^29.1.1",
+    "vitest": "^4.1.10"
+  }
+}
