@@ -57,4 +57,12 @@ describe('clearToWhite', () => {
     clearToWhite();
     expect(document.body.style.backgroundColor).toBe('white');
   });
+
+  it('entfernt alle Kreise aus dem DOM', () => {
+    createCircle();
+    createCircle();
+    expect(document.body.querySelectorAll('.circle').length).toBe(2);
+    clearToWhite();
+    expect(document.body.querySelectorAll('.circle').length).toBe(0);
+  });
 });

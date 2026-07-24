@@ -31,6 +31,8 @@ function createCircle() {
 
 function clearToWhite() {
   document.body.style.backgroundColor = 'white';
+  const circles = document.body.querySelectorAll('.circle');
+  circles.forEach((circle) => circle.remove());
 }
 
 function init() {
