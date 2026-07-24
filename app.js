@@ -36,7 +36,7 @@ function clearToWhite() {
 function init() {
   const colorBtn = document.getElementById('colorBtn');
   const circleBtn = document.getElementById('circleBtn');
-  const whiteBtn = document.getElementById('whiteBtn');
+  const clearBtn = document.getElementById('clearBtn');
 
   if (colorBtn) {
     colorBtn.addEventListener('click', changeBackgroundColor);
@@ -46,8 +46,8 @@ function init() {
     circleBtn.addEventListener('click', createCircle);
   }
 
-  if (whiteBtn) {
-    whiteBtn.addEventListener('click', clearToWhite);
+  if (clearBtn) {
+    clearBtn.addEventListener('click', clearToWhite);
   }
 }
 
