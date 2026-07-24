@@ -1,6 +1,6 @@
 import { describe, it, expect, beforeEach } from 'vitest';
 import { JSDOM } from 'jsdom';
-import { randomRGB, changeBackgroundColor, createCircle } from '../app.js';
+import { randomRGB, changeBackgroundColor, createCircle, resetToWhite } from '../app.js';
 
 beforeEach(() => {
   const dom = new JSDOM(`<!DOCTYPE html><html><body></body></html>`, {
@@ -43,8 +43,18 @@ describe('createCircle', () => {
     const circle = document.body.querySelector('.circle');
     expect(circle).not.toBeNull();
     expect(circle.style.borderRadius).toBe('50%');
+    expect(circle.style.position).toBe('absolute');
     const width = parseFloat(circle.style.width);
     expect(width).toBeGreaterThanOrEqual(50);
     expect(width).toBeLessThanOrEqual(150);
+  });
+});
+
+describe('resetToWhite', () => {
+  it('setzt die Hintergrundfarbe auf weiss', () => {
+    changeBackgroundColor();
+    expect(document.body.style.backgroundColor).not.toBe('white');
+    resetToWhite();
+    expect(document.body.style.backgroundColor).toBe('white');
   });
 });

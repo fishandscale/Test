@@ -29,9 +29,14 @@ function createCircle() {
   document.body.appendChild(circle);
 }
 
+function resetToWhite() {
+  document.body.style.backgroundColor = 'white';
+}
+
 function init() {
   const colorBtn = document.getElementById('colorBtn');
   const circleBtn = document.getElementById('circleBtn');
+  const whiteBtn = document.getElementById('whiteBtn');
 
   if (colorBtn) {
     colorBtn.addEventListener('click', changeBackgroundColor);
@@ -40,10 +45,14 @@ function init() {
   if (circleBtn) {
     circleBtn.addEventListener('click', createCircle);
   }
+
+  if (whiteBtn) {
+    whiteBtn.addEventListener('click', resetToWhite);
+  }
 }
 
 if (typeof module !== 'undefined' && module.exports) {
-  module.exports = { randomRGB, changeBackgroundColor, createCircle, init };
+  module.exports = { randomRGB, changeBackgroundColor, createCircle, resetToWhite, init };
 }
 
 init();
